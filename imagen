@@ -1,0 +1,4 @@
+#!/bin/sh
+# imagen-gpt · el comando en Mac (o Git Bash). En PowerShell / cmd de Windows se usa  .\imagen  (imagen.cmd). El trabajo lo hace imagen.py.
+D="$(cd "$(dirname "$0")" && pwd)"; P="$D/.venv/bin/python"; [ -x "$P" ] || P="$D/.venv/Scripts/python.exe"; [ -x "$P" ] || P=python3
+PYTHONUTF8=1 exec "$P" "$D/imagen.py" "$@"
